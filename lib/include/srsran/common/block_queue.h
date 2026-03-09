@@ -53,7 +53,6 @@ public:
     virtual void pushing(const myobj& obj) = 0;
   };
 
-  // explicit block_queue<myobj>(int capacity_ = -1) ALINK fixed compiler error c++20
   explicit block_queue(int capacity_ = -1)
   {
     pthread_mutex_init(&mutex, NULL);
@@ -64,6 +63,7 @@ public:
     enable           = true;
     num_threads      = 0;
   }
+
   ~block_queue()
   {
     // Unlock threads waiting at push or pop

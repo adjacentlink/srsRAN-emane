@@ -668,8 +668,6 @@ void phy_common::reset_measurements(uint32_t cc_idx)
       reset_measurements(cc);
     }
 
-    // If cc_idx >= SRSRAN_MAX_CARRIERS all have been reset, exit the
-    // function to avoid out-of-bounds memory access
     return;
   }
 

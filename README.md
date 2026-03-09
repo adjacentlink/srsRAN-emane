@@ -6,6 +6,8 @@ srsRAN-emane enables emulating an LTE network in
 [EMANE](https://github.com/adjacentlink/emane.git) on a laptop,
 desktop or other dedicated computer resources. Software Defined Radio
 (SDR) hardware is not required.
+[![Build Status](https://github.com/srsran/srsRAN_4G/actions/workflows/ccpp.yml/badge.svg)](https://github.com/srsran/srsRAN_4G/actions/workflows/ccpp.yml)
+[![CodeQL](https://github.com/srsran/srsRAN_4G/actions/workflows/codeql.yml/badge.svg)](https://github.com/srsran/srsRAN_4G/actions/workflows/codeql.yml)
 
 The srsRAN LTE applications, `srsenb`, `srsue`, `srsepc` and
 `srsmbms`, are adapted to send RF traffic through the EMANE emulation
