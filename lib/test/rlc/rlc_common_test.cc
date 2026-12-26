@@ -40,7 +40,10 @@ class rlc_tester : public srsue::pdcp_interface_rlc, public srsue::rrc_interface
 public:
   rlc_tester()
   {
-    bzero(sdus, sizeof(sdus));
+    for(size_t n = 0; n < MAX_NBUFS; ++n)
+     {
+        sdus[n].reset();
+     }
     n_sdus           = 0;
     expected_sdu_len = 0;
   }
